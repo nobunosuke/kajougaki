@@ -1,0 +1,12 @@
+{
+  "name": "kajougaki",
+  "description": "AI の長い返事を、パッと見て分かる箇条書きにするスキル",
+  "version": "1.0.0",
+  "skills": "./skills/",
+  "author": {
+    "name": "nobunosuke"
+  },
+  "homepage": "https://github.com/nobunosuke/kajougaki",
+  "repository": "https://github.com/nobunosuke/kajougaki",
+  "license": "MIT"
+}
