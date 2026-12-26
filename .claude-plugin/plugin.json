@@ -8,5 +8,6 @@
   },
   "homepage": "https://github.com/nobunosuke/kajougaki",
   "repository": "https://github.com/nobunosuke/kajougaki",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/nobunosuke/kajougaki/blob/main/PRIVACY.md"
 }
